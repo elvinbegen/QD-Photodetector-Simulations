@@ -11,7 +11,7 @@ To find how well an Ag₂Te QD photodetector absorbs light at 1550 nm and conver
 
 ## Planned approach
 
-1. **Optical (FDTD):** model the QD active layer using the QD size (≈ 3.8 nm) and material inputs from [Ag2Te-DFT-Simulations](https://github.com/elvinbegen/Ag2Te-DFT-Simulations), and calculate absorption in the active layer at 1550 nm.
+1. **Optical (FDTD):** model the QD active layer using the QD size (≈ 4.0 nm) and the QD optical constants (n, k) from [Ag2Te-DFT-Simulations](https://github.com/elvinbegen/Ag2Te-DFT-Simulations), and calculate absorption in the active layer at 1550 nm.
 2. **Electrical (CHARGE):** use the FDTD generation rate to calculate photocurrent, responsivity, dark current and bandwidth.
 3. **Output:** a short parameter set (responsivity, bandwidth, noise) for the FMCW system model.
 
